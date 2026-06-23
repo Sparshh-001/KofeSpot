@@ -20,3 +20,19 @@ export interface Cafe {
   close: string;
   price: string;
 }
+
+export interface UserLocation {
+  latitude: number;
+  longitude: number;
+}
+
+export interface NearbyCafe {
+  id: string;
+  name: string;
+  address: string;
+  distanceMeters: number;
+  latitude: number;
+  longitude: number;
+  osmType: "node" | "way" | "relation";
+  osmId: number;
+}
