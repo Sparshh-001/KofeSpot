@@ -133,7 +133,7 @@ export function CafeExplorer({ initialQuery = "" }: { initialQuery?: string }) {
   const statusCopy =
     fetchState === "locating"
       ? "Waiting for browser location permission..."
-      : "Searching OpenStreetMap cafes within 2 km...";
+      : "Searching OpenStreetMap cafes within 15 km...";
 
   const filters = (
     <div className="space-y-8">
@@ -141,10 +141,11 @@ export function CafeExplorer({ initialQuery = "" }: { initialQuery?: string }) {
         <p className="mb-4 text-xs font-bold uppercase tracking-[.18em] text-ink/45">Distance</p>
         <div className="space-y-2">
           {[
-            ["any", "Within 2 km"],
-            ["500", "Under 500 m"],
+            ["any", "Any distance"],
             ["1000", "Under 1 km"],
-            ["1500", "Under 1.5 km"],
+            ["5000", "Under 5 km"],
+            ["10000", "Under 10 km"],
+            ["12000", "Under 12 km"],
           ].map(([value, label]) => (
             <button
               onClick={() => setDistance(value)}

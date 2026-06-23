@@ -1,7 +1,7 @@
 import { NearbyCafe, UserLocation } from "@/types";
 
 const OVERPASS_ENDPOINT = "https://overpass-api.de/api/interpreter";
-const SEARCH_RADIUS_METERS = 2000;
+const SEARCH_RADIUS_METERS = 15000;
 
 type OverpassElement = {
   type: "node" | "way" | "relation";
